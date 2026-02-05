@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Calculadora.MainPage">
+    <Grid Margin="20" ColumnSpacing="10" RowSpacing="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+            <RowDefinition Height="*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="7" Grid.Column="0" Text="±"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="7" Grid.Column="1" Text="0" Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="7" Grid.Column="2" Text="." Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="Blue" Grid.Row="7" Grid.Column="3" Text="=" Clicked="Boton_Presionado"></Button>
+
+        <Button BackgroundColor ="CadetBlue" Grid.Row="6" Grid.Column="0" Text="1" Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="6" Grid.Column="1" Text="2" Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="6" Grid.Column="2" Text="3" Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="Blue" Grid.Row="6" Grid.Column="3" Text="+" Clicked="Boton_Presionado"></Button>
+        
+        <Button BackgroundColor ="CadetBlue" Grid.Row="5" Grid.Column="0" Text="4" Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="5" Grid.Column="1" Text="5" Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="5" Grid.Column="2" Text="6" Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="Blue" Grid.Row="5" Grid.Column="3" Text="-" Clicked="Boton_Presionado"></Button>
+        
+        <Button BackgroundColor ="CadetBlue" Grid.Row="4" Grid.Column="0" Text="7" Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="4" Grid.Column="1" Text="8" Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="4" Grid.Column="2" Text="8" Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="Blue" Grid.Row="4" Grid.Column="3" Text="*" Clicked="Boton_Presionado"></Button>
+        
+        <Button BackgroundColor ="CadetBlue" Grid.Row="3" Grid.Column="0" Text="1/x"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="3" Grid.Column="1" Text="x²"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="3" Grid.Column="2" Text="√x"></Button>
+        <Button BackgroundColor ="Blue" Grid.Row="3" Grid.Column="3" Text="/" Clicked="Boton_Presionado"></Button>
+        
+        <Button BackgroundColor ="CadetBlue" Grid.Row="2" Grid.Column="0" Text="%"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="2" Grid.Column="1" Text="CE"></Button>
+        <Button BackgroundColor ="CadetBlue" Grid.Row="2" Grid.Column="2" Text="C" Clicked="Boton_Presionado"></Button>
+        <Button BackgroundColor ="Blue" Grid.Row="2" Grid.Column="3" Text="Borrar" Clicked="Boton_Presionado"></Button>
+        
+        <Label x:Name ="Display" Grid.Row="1" Grid.Column ="0" Grid.ColumnSpan="4" Text="0" HorizontalOptions="End" VerticalOptions="Center" FontSize="50"/>
+        <Label x:Name= "Auxiliar" Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="4" Text="" HorizontalOptions="End" VerticalOptions="Center" FontSize="50"/>
+    </Grid>
+</ContentPage>
