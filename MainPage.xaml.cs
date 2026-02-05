@@ -60,6 +60,8 @@
             }
         }
 
+        // Esta funcion procesa la operacion cada vez que se presiona un boton de operacion
+
         private void ProcesarOperacion(string nuevaOp)
         {
 
@@ -79,6 +81,9 @@
             Display.Text = "0";
         }
 
+
+
+        // Esta funcion va haciendo las operaciones acumuladas para que solo este el valor de las ya realizadas y el nuevo valor
         private void Calcular(float num2 = 0)
         {
             if (op == "")
